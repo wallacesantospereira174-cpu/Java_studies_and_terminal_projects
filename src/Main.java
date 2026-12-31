@@ -24,6 +24,11 @@ public class Main {
         int nota3 = entrada.nextInt();
         System.out.println("Digite sua matricula:\n");
         int matricula = entrada.nextInt();
+        if(alunos.containsKey(matricula)){
+            System.out.println("Essa matrícula já está cadastrada!");
+            return;
+
+        }
 
         aluno aluno1 = new aluno (nome, idade, nota,nota2,nota3,matricula);
         alunos.put(aluno1.matricula, aluno1);
